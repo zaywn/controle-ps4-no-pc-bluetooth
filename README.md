@@ -1,5 +1,20 @@
 # Controle PS4 no PC — conexão automática por Bluetooth
 
+## ⬇️ BAIXAR E USAR AGORA (sem estresse)
+
+### [Clique aqui para baixar tudo em ZIP](https://github.com/zaywn/controle-ps4-no-pc-bluetooth/archive/refs/heads/main.zip)
+
+Depois é só:
+
+1. **Extraia o ZIP** (botão direito > Extrair tudo). Não rode de dentro do zip.
+2. Dê dois cliques em **`INICIAR.bat`** e aceite o aviso de administrador.
+3. Segure **PS + SHARE** no controle até a luz piscar rápido.
+4. Pronto — o programa acha, pareia e conecta sozinho.
+
+> Se o Windows mostrar “protegeu o seu computador”, clique em **Mais informações > Executar assim mesmo**. Isso acontece porque o programa é compilado na sua máquina e não tem assinatura paga.
+
+---
+
 Jeito fácil de conectar o controle de PS4 (DualShock 4) no PC com Windows, sem ficar abrindo as configurações de Bluetooth toda vez.
 
 O programa procura o controle, pareia, conecta e, se a conexão cair ou o pareamento antigo travar, tenta reconectar ou refazer o pareamento sozinho.
