@@ -1,0 +1,40 @@
+CONTROLE PS4 - CONEXAO AUTOMATICA POR BLUETOOTH
+================================================
+
+COMO USAR
+1) Extraia TODO o zip (botao direito > Extrair tudo). Nao rode de dentro do zip.
+2) De dois cliques em INICIAR.bat
+   - Na primeira vez ele cria o ControlePS4.exe sozinho (2 segundos).
+   - Aceite o aviso de administrador.
+3) Segure PS + SHARE no controle ate a luz piscar rapido.
+4) O programa acha o controle, pareia e conecta sozinho.
+
+Na janela do programa:
+  R = refazer o pareamento do zero
+  S = abrir configuracoes de Bluetooth do Windows
+  I = iniciar escondido junto com o Windows
+  U = remover o inicio automatico
+  Q = sair
+
+SE O WINDOWS AVISAR "PROTEGEU O SEU COMPUTADOR"
+Clique em "Mais informacoes" > "Executar assim mesmo".
+Dica: antes de extrair, clique com o botao direito no .zip >
+Propriedades > marque "Desbloquear" > OK. Evita esse aviso.
+
+SE NAO FUNCIONAR
+O arquivo de log fica em: %TEMP%\controle-ps4-log.txt
+(cole esse caminho no Executar do Windows - tecla Windows + R).
+Mande uma foto da janela ou o conteudo do log.
+
+DRIVERS DO BLUETOOTH
+Se o Windows disser "dispositivo nao responde" ou o adaptador falhar,
+rode Atualizar-Drivers.bat e escolha 1 (FAZER TUDO). Depois reinicie o PC.
+
+ARQUIVOS
+INICIAR.bat           - abre tudo (cria o EXE se precisar)
+ControlePS4.cs        - codigo-fonte do programa
+Construir-EXE.bat     - recria o EXE (usa o compilador que ja vem no Windows)
+app.manifest          - pede permissao de administrador
+ControlePS4.ps1       - versao de reserva em PowerShell
+Atualizar-Drivers.bat - menu para atualizar/reparar o driver do adaptador
+Atualizar-Drivers-Bluetooth.ps1 - codigo do menu de drivers
